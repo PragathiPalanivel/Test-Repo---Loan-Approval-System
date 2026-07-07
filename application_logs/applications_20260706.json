@@ -1,0 +1,550 @@
+[
+  {
+    "timestamp": "2026-07-06T05:00:23.290862",
+    "applicant_id": "APPL001",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL001",
+      "age": 33,
+      "income": 60000,
+      "employment_type": "salaried",
+      "credit_score": 780,
+      "loan_amount": 150000,
+      "tenure_months": 60,
+      "existing_liabilities": 20000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-D55878157D35",
+      "applicant_id": "APPL001",
+      "decision": "Review",
+      "risk_score": 72.0,
+      "confidence_level": 0.78,
+      "case_id": "CASE-APP-D55878157D35",
+      "explanation": "Your application cannot be approved or rejected in its current form and has been referred for manual underwriting review. You have a strong credit score of 780, which reflects excellent financial discipline and is a significant point in your favor. However, the loan as submitted ($150,000 over 60 months) presents a serious affordability concern: your estimated monthly payment of approximately $2,832 \u2014 when combined with your existing monthly debt obligations of $1,667 \u2014 would consume roughly 90% of your gross monthly income. This far exceeds safe lending thresholds. Additionally, several required fields are missing from your application, including the loan purpose, any assets or collateral you may hold, and your employment tenure. To move your application forward, we recommend the following: (1) Provide all missing application details, particularly collateral/assets and employment history; (2) Consider requesting a reduced loan amount in the range of $60,000\u2013$75,000 to bring post-loan DTI to a manageable level; (3) Explore an extended repayment tenure of 84\u2013120 months to reduce monthly payment pressure; or (4) Consider debt consolidation of existing liabilities as a condition of approval to free up monthly cash flow. A loan officer will contact you to discuss restructuring options.",
+      "key_factors": [
+        "Post-loan DTI of ~90% far exceeds safe threshold of 36-43%, indicating severe repayment stress if loan is approved as submitted",
+        "Strong credit score of 780 ('Very Good' range) demonstrates historically responsible financial behavior and low default probability",
+        "Loan amount of $150,000 is 2.5x annual income with a 60-month tenure, creating an unsustainable monthly payment burden (~$2,832/month)",
+        "Multiple critical application fields are missing \u2014 including loan purpose, collateral/assets, and employment tenure \u2014 preventing complete underwriting evaluation",
+        "Current pre-loan DTI of 33.3% already sits at the upper boundary of acceptable thresholds, leaving minimal buffer before adding new debt obligations"
+      ],
+      "timestamp": "2026-07-05T23:30:23.277686Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T05:10:34.895418",
+    "applicant_id": "APPL003",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL003",
+      "age": 35,
+      "income": 60000,
+      "employment_type": "salaried",
+      "credit_score": 800,
+      "loan_amount": 150000,
+      "tenure_months": 60,
+      "existing_liabilities": 20000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-2793A7EE650F",
+      "applicant_id": "APPL003",
+      "decision": "Review",
+      "risk_score": 52.0,
+      "confidence_level": 0.63,
+      "case_id": "CASE-APP-2793A7EE650F",
+      "explanation": "Your application presents a genuinely mixed risk profile that warrants a manual review rather than an outright approval or rejection. On the positive side, your credit score of 800 is exceptional and demonstrates a strong history of responsible credit management \u2014 this is one of your strongest assets in this application. Your salaried employment also contributes to a stable income profile. However, there are significant concerns that prevent an immediate approval: (1) The requested loan amount of $150,000 is 2.5 times your annual income of $60,000, exceeding standard lending comfort thresholds. (2) When combined with your existing $20,000 in liabilities, your estimated post-loan monthly debt obligations would consume a very high proportion of your monthly income, leaving limited financial cushion. (3) Several important details are missing from your application \u2014 including the purpose of the loan, your employment tenure, a breakdown of your existing debts, and your residential status \u2014 all of which are necessary for a complete risk assessment. We encourage you to resubmit with these details to facilitate a faster and more favorable review. A loan officer will be in touch to guide you through the additional documentation required.",
+      "key_factors": [
+        "Exceptional credit score of 800 significantly reduces default risk and supports a favorable assessment",
+        "Loan-to-income ratio of 2.5x ($150,000 loan vs $60,000 annual income) exceeds the conventional 2x safe threshold, elevating loan amount risk to HIGH",
+        "Post-loan debt-to-income ratio would rise substantially \u2014 estimated combined monthly obligations (~$4,499/month) against ~$5,000/month gross income suggests a post-loan DTI exceeding 85%, which is critically high",
+        "Multiple critical data gaps (employment tenure, loan purpose, liability breakdown, residential status) prevent a fully confident underwriting decision",
+        "Income stability score of 82 and low employment risk are positive signals, but lack of employer/industry data introduces residual uncertainty"
+      ],
+      "timestamp": "2026-07-05T23:40:34.883206Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T05:12:44.416016",
+    "applicant_id": "APPL002",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL002",
+      "age": 35,
+      "income": 75000,
+      "employment_type": "salaried",
+      "credit_score": 810,
+      "loan_amount": 150000,
+      "tenure_months": 39,
+      "existing_liabilities": 20000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-15A49FF1D974",
+      "applicant_id": "APPL002",
+      "decision": "Review",
+      "risk_score": 28.0,
+      "confidence_level": 0.62,
+      "case_id": "CASE-APP-15A49FF1D974",
+      "explanation": "Your application demonstrates a strong financial foundation. Your credit score of 810 is exceptional, your current debt obligations are within healthy limits at approximately 26.7% of annual income, and your salaried employment profile signals reliable income stability. Under normal circumstances, these indicators would support a clear approval decision. However, your application has been flagged for manual review for two reasons: (1) a technical issue prevented full analysis of the $150,000 loan amount relative to your income, and (2) several key fields \u2014 including loan purpose, employment duration, monthly living expenses, and number of dependents \u2014 were not provided. These are required for a complete underwriting assessment and to ensure compliance with responsible lending standards. You will be contacted to supply the missing information, after which a final decision is expected to be favorable given your strong credit profile.",
+      "key_factors": [
+        "Exceptional credit score of 810 places applicant in top tier of creditworthiness, strongly supporting approval",
+        "Manageable existing DTI of 26.67% on current liabilities is well within conventional lending thresholds",
+        "Stable salaried employment with high income stability score of 85 indicates reliable repayment capacity",
+        "Loan amount of $150,000 could not be fully risk-assessed due to a financial analysis parsing failure \u2014 loan-to-income ratio remains unverified",
+        "Multiple missing application fields (loan purpose, employment duration, monthly expenses, collateral, dependents) prevent complete underwriting and introduce decisional uncertainty"
+      ],
+      "timestamp": "2026-07-05T23:42:44.404547Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T05:14:49.365286",
+    "applicant_id": "APPL002",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL002",
+      "age": 35,
+      "income": 80000,
+      "employment_type": "salaried",
+      "credit_score": 810,
+      "loan_amount": 90000,
+      "tenure_months": 50,
+      "existing_liabilities": 0,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-B576E76C82C3",
+      "applicant_id": "APPL002",
+      "decision": "Review",
+      "risk_score": 28.0,
+      "confidence_level": 0.62,
+      "case_id": "CASE-APP-B576E76C82C3",
+      "explanation": "Your core financial profile is strong. An 810 credit score, zero existing debt, and stable salaried income of $80,000 per year are all highly favorable indicators that reflect responsible financial management. Under normal circumstances, this profile would point toward approval. However, your application is currently missing six fields that are required for a complete underwriting assessment \u2014 most critically, the loan purpose, employment duration, employer name, residential status, and number of dependents. Without these, we are unable to complete a debt-to-income analysis, verify employment stability, or confirm product suitability as required by lending compliance standards. Your application has been referred for manual review. A loan officer will contact you to collect the missing information, after which a final decision can typically be reached promptly. Based on your current profile, your prospects upon completing the application are favorable.",
+      "key_factors": [
+        "Exceptional credit score of 810 with zero existing liabilities \u2014 strongest positive signal in the application",
+        "High income stability score (88/100) with salaried employment classified as low employment risk",
+        "Six critical underwriting fields missing, including loan amount, loan purpose, employment duration, and residential status \u2014 prevents full risk quantification",
+        "DTI ratio cannot be definitively calculated without confirmed loan amount, though partial data suggests a loan-to-income ratio of approximately 1.125x ($90,000 / $80,000), which is within acceptable bounds if confirmed",
+        "Incomplete application prevents regulatory-compliant product suitability determination"
+      ],
+      "timestamp": "2026-07-05T23:44:49.353303Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T05:19:06.963431",
+    "applicant_id": "APPL005",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL005",
+      "age": 35,
+      "income": 80000,
+      "employment_type": "salaried",
+      "credit_score": 820,
+      "loan_amount": 80000,
+      "tenure_months": 60,
+      "existing_liabilities": 5000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-0189E8A51D36",
+      "applicant_id": "APPL005",
+      "decision": "Review",
+      "risk_score": 18.0,
+      "confidence_level": 0.72,
+      "case_id": "CASE-APP-0189E8A51D36",
+      "explanation": "Your application demonstrates a very strong financial profile. Your credit score of 820 is exceptional, your existing debt burden is minimal, and your salaried income of $80,000 provides solid repayment capacity for the requested $80,000 loan. A preliminary financial analysis estimates your post-loan debt-to-income ratio at approximately 29%, which remains within acceptable lending thresholds. However, your application has been routed for manual review rather than immediate approval due to several incomplete data fields that are required for a fully compliant underwriting decision. Specifically, we were unable to confirm your loan purpose, employment duration, monthly household expenses, and supporting income documentation. Additionally, our systems flagged a minor data anomaly suggesting your income and debt figures may have been entered as rounded annual estimates rather than verified actuals. To proceed to approval, please submit: (1) a recent pay stub or bank statement confirming your income, (2) the stated purpose of the loan, (3) your length of employment with your current employer, and (4) an estimate of your monthly household expenses. Once these items are received and verified, your application is well-positioned for approval given your otherwise excellent financial standing.",
+      "key_factors": [
+        "Exceptional credit score of 820 places applicant in the top tier of creditworthiness with a statistically very low default probability (<1%), strongly supporting approval.",
+        "Debt-to-income ratio of 6.25% is well below the 36% healthy threshold; even with the new $80,000 loan factored in, projected combined DTI of ~29% remains within acceptable regulatory limits.",
+        "Income stability score of 88/100 with salaried employment classified as low employment risk reflects reliable, predictable cash flow sufficient to service the requested loan.",
+        "Multiple critical data gaps \u2014 including loan purpose, employment duration, monthly expenses, and collateral details \u2014 prevent a complete underwriting assessment and introduce residual uncertainty.",
+        "Low-severity anomalies flagged in financial data (precision anomaly in income/debt figures and round-number loan amount) require source document verification before final approval can be issued."
+      ],
+      "timestamp": "2026-07-05T23:49:06.949814Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T05:38:02.603005",
+    "applicant_id": "APPL001",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL001",
+      "age": 35,
+      "income": 70000,
+      "employment_type": "salaried",
+      "credit_score": 840,
+      "loan_amount": 150000,
+      "tenure_months": 60,
+      "existing_liabilities": 20000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-356726193023",
+      "applicant_id": "APPL001",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "CASE-2025-APP356726193023-REV",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T00:08:02.592191Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T05:39:23.639744",
+    "applicant_id": "APPL001",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL001",
+      "age": 35,
+      "income": 80000,
+      "employment_type": "salaried",
+      "credit_score": 840,
+      "loan_amount": 70000,
+      "tenure_months": 60,
+      "existing_liabilities": 0,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-97F79CD98F1F",
+      "applicant_id": "APPL001",
+      "decision": "Approve",
+      "risk_score": 8.0,
+      "confidence_level": 0.0097,
+      "case_id": "CASE-APP-97F79CD98F1F",
+      "explanation": "Congratulations! Your loan application has been approved. You present an exceptionally strong financial profile across all evaluated criteria. Your credit score of 840 reflects outstanding credit management, your debt-to-income ratio of 17.5% is well within healthy limits, and the requested loan amount is comfortably proportionate to your annual income of $80,000. Your salaried employment and absence of existing liabilities further reinforce your ability to service this loan reliably. All approval conditions have been met with significant margin.",
+      "key_factors": [
+        "Exceptional credit score of 840, far exceeding the 700 minimum approval threshold",
+        "Very low DTI ratio of 0.175 (17.5%), well below the 0.50 approval ceiling",
+        "Loan-to-income ratio of 0.875x, significantly under the 2.5x approval limit",
+        "Salaried employment with low employment risk and high income stability score of 88",
+        "Zero existing liabilities, providing maximum debt service capacity"
+      ],
+      "timestamp": "2026-07-06T00:09:23.628969Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T05:42:53.608081",
+    "applicant_id": "APPL008",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL008",
+      "age": 35,
+      "income": 50000,
+      "employment_type": "salaried",
+      "credit_score": 560,
+      "loan_amount": 150000,
+      "tenure_months": 45,
+      "existing_liabilities": 20000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-1544318BD0DE",
+      "applicant_id": "APPL008",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "CASE-APP1544318BD0DE-20250611-001",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T00:12:53.596175Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T05:44:06.598165",
+    "applicant_id": "APPL008",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL008",
+      "age": 35,
+      "income": 40000,
+      "employment_type": "salaried",
+      "credit_score": 560,
+      "loan_amount": 150000,
+      "tenure_months": 45,
+      "existing_liabilities": 20000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-3B72EBC2800D",
+      "applicant_id": "APPL008",
+      "decision": "Reject",
+      "risk_score": 96.0,
+      "confidence_level": 0.0097,
+      "case_id": "CASE-APP-3B72EBC2800D",
+      "explanation": "We are unable to approve your loan application at this time. Your application was reviewed based on key financial criteria, and unfortunately three separate hard rejection thresholds were triggered: (1) your current credit score of 560 falls below our minimum requirement of 600, indicating elevated credit risk; (2) your debt-to-income ratio significantly exceeds safe lending limits, meaning your existing debt obligations already surpass your monthly income; and (3) the requested loan amount relative to your annual income exceeds our maximum allowable ratio. We encourage you to work on reducing existing liabilities, improving your credit score over the next 12\u201318 months, and reapplying once your financial profile has strengthened. Please consider consulting a financial advisor for a debt reduction plan.",
+      "key_factors": [
+        "Credit score of 560 is below the 600 minimum threshold, falling in the subprime range \u2014 triggers automatic rejection",
+        "DTI ratio of 1.1667 (116.67%) critically exceeds the 0.75 rejection threshold \u2014 applicant owes more than their entire monthly income in debt obligations",
+        "Loan-to-income ratio of 3.75x exceeds the 3.5x maximum allowable threshold \u2014 triggers automatic rejection",
+        "Existing liabilities of $20,000 represent a 50% liability-to-income ratio, severely limiting additional debt service capacity",
+        "Although employment type is salaried (positive factor), income of $40,000 is insufficient to support the requested loan amount given existing debt burden"
+      ],
+      "timestamp": "2026-07-06T00:14:06.587652Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T05:50:48.331688",
+    "applicant_id": "APPL001",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL001",
+      "age": 35,
+      "income": 60000,
+      "employment_type": "salaried",
+      "credit_score": 810,
+      "loan_amount": 60000,
+      "tenure_months": 60,
+      "existing_liabilities": 20000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-884AC813D142",
+      "applicant_id": "APPL001",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "CASE-APP-884AC813D142",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T00:20:48.320069Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T06:02:37.770038",
+    "applicant_id": "APPL009",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL009",
+      "age": 35,
+      "income": 85000,
+      "employment_type": "salaried",
+      "credit_score": 820,
+      "loan_amount": 100000,
+      "tenure_months": 50,
+      "existing_liabilities": 0,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-5D3E2B0CFD75",
+      "applicant_id": "APPL009",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "CASE-APP5D3E2B0CFD75-20250611-001",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T00:32:37.759948Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T06:04:39.252480",
+    "applicant_id": "APPL006",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL006",
+      "age": 35,
+      "income": 95000,
+      "employment_type": "salaried",
+      "credit_score": 840,
+      "loan_amount": 90000,
+      "tenure_months": 45,
+      "existing_liabilities": 0,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-F294CD158D9D",
+      "applicant_id": "APPL006",
+      "decision": "Approve",
+      "risk_score": 12.0,
+      "confidence_level": 0.009300000000000001,
+      "case_id": "CASE-APP-F294CD158D9D-20250113-001",
+      "explanation": "Congratulations! Based on your application profile, your loan request has been APPROVED. You present a strong borrower profile: your credit score of 840 reflects excellent financial responsibility, your debt-to-income ratio of approximately 25% is well within healthy limits, and your requested loan amount of $90,000 is comfortably proportionate to your annual income of $95,000. Your salaried employment further supports consistent repayment ability. All approval criteria have been met with a high degree of confidence. Please note that your zero reported existing liabilities will be subject to standard verification during final processing.",
+      "key_factors": [
+        "Excellent credit score of 840 \u2014 well above the 700 minimum threshold, classified as low risk",
+        "Low DTI ratio of 0.2528 (25.28%) \u2014 comfortably below the 0.50 approval ceiling and sub-0.30 benchmark",
+        "Salaried employment with low employment risk \u2014 satisfies employment type condition for approval",
+        "Loan-to-income ratio of ~0.95x \u2014 significantly below the 2.5x approval cap and 3.5x rejection trigger",
+        "Zero existing liabilities and strong income of $95,000 \u2014 reinforces repayment capacity and financial stability"
+      ],
+      "timestamp": "2026-07-06T00:34:39.240717Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T06:07:09.668663",
+    "applicant_id": "APPL006",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL006",
+      "age": 32,
+      "income": 40000,
+      "employment_type": "contract",
+      "credit_score": 530,
+      "loan_amount": 120000,
+      "tenure_months": 45,
+      "existing_liabilities": 20000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-5FA8119F0796",
+      "applicant_id": "APPL006",
+      "decision": "Reject",
+      "risk_score": 92.0,
+      "confidence_level": 0.0095,
+      "case_id": "CASE-APP-5FA8119F0796",
+      "explanation": "We are unable to approve your loan application at this time. Your application has been declined based on two critical financial indicators: your current credit score of 530 falls below our minimum requirement of 600, and your debt-to-income ratio of 0.90 (90%) significantly exceeds our maximum allowable threshold of 0.75 (75%). This means that a substantial portion of your income is already committed to existing debt obligations, which limits your capacity to responsibly take on additional debt. We encourage you to focus on reducing your existing liabilities, improving your credit score by ensuring timely payments and reducing credit utilization, and reapplying once your financial profile has strengthened. You may also wish to consult a financial advisor for a tailored debt reduction plan.",
+      "key_factors": [
+        "Credit score of 530 is critically below the 600 minimum threshold, triggering automatic rejection",
+        "DTI ratio of 0.90 far exceeds the 0.75 rejection threshold, indicating severe debt burden",
+        "Loan-to-income ratio of 3.0x approaches the 3.5x rejection ceiling, compounding financial risk",
+        "Existing liabilities of $20,000 represent a 50% liability-to-income ratio against $40,000 annual income",
+        "Contract employment type adds medium employment risk with no long-term income guarantees"
+      ],
+      "timestamp": "2026-07-06T00:37:09.658584Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T08:03:31.504879",
+    "applicant_id": "APPL001",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL001",
+      "age": 33,
+      "income": 80000,
+      "employment_type": "salaried",
+      "credit_score": 800,
+      "loan_amount": 90000,
+      "tenure_months": 60,
+      "existing_liabilities": 0,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-B5E02AF43166",
+      "applicant_id": "APPL001",
+      "decision": "Approve",
+      "risk_score": 12.0,
+      "confidence_level": 0.0097,
+      "case_id": "CASE-20240115-B5E02AF43166-APR",
+      "explanation": "Congratulations! Your loan application has been approved. You present an exceptionally strong financial profile across all evaluated criteria. Your credit score of 800 reflects an outstanding history of responsible credit management. Your debt-to-income ratio of 22.5% is well within healthy limits, meaning your proposed loan payment is very manageable relative to your income. As a salaried professional earning $80,000 annually with no existing liabilities, you demonstrate strong and stable repayment capacity. The requested loan amount of $90,000 represents only 1.125 times your annual income, which is a conservative and comfortable borrowing level. All approval conditions have been met with significant margin.",
+      "key_factors": [
+        "Excellent credit score of 800 \u2014 well above the 700 minimum threshold for approval",
+        "Low DTI ratio of 0.225 (22.5%) \u2014 significantly below the 0.50 approval ceiling and 0.75 rejection threshold",
+        "Salaried employment with low employment risk \u2014 meets stable income requirement",
+        "Loan-to-income ratio of 1.125x \u2014 well within the 2.5x approval limit and far below the 3.5x rejection threshold",
+        "Zero existing liabilities \u2014 strong repayment capacity with no competing debt obligations"
+      ],
+      "timestamp": "2026-07-06T02:33:31.493203Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T08:05:55.108719",
+    "applicant_id": "APPL002",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL002",
+      "age": 35,
+      "income": 70000,
+      "employment_type": "salaried",
+      "credit_score": 770,
+      "loan_amount": 90000,
+      "tenure_months": 60,
+      "existing_liabilities": 5000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-EE7D73106E28",
+      "applicant_id": "APPL002",
+      "decision": "Approve",
+      "risk_score": 28.0,
+      "confidence_level": 0.0092,
+      "case_id": "CASE-20250706-APP-EE7D73106E28-001",
+      "explanation": "Congratulations! Your loan application has been approved. Your excellent credit score of 770 reflects a strong repayment history and responsible financial behavior. Your debt-to-income ratio of approximately 32.9% is well within acceptable limits, and your requested loan amount of $90,000 represents only 1.29 times your annual income \u2014 a comfortable level of leverage for a 60-month term. Your salaried employment further supports a stable and predictable income profile. All key approval criteria have been met. You may expect standard loan terms; please ensure your income and employment documentation is submitted for final verification.",
+      "key_factors": [
+        "Credit score of 770 \u2014 well above the 700 threshold, classified as LOW risk",
+        "DTI ratio of 0.3287 \u2014 comfortably below the 0.50 APPROVE ceiling and far from the 0.75 REJECT trigger",
+        "Salaried employment with LOW employment risk \u2014 meets stable income criteria",
+        "Loan-to-income ratio of 1.29x \u2014 well within the 2.5x APPROVE limit and far below the 3.5x REJECT threshold",
+        "Age of 35 \u2014 satisfies the minimum age requirement of 21"
+      ],
+      "timestamp": "2026-07-06T02:35:55.097992Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T08:07:30.761667",
+    "applicant_id": "APPL002",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL002",
+      "age": 35,
+      "income": 70000,
+      "employment_type": "salaried",
+      "credit_score": 720,
+      "loan_amount": 110000,
+      "tenure_months": 60,
+      "existing_liabilities": 5000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-8E67CC3D056B",
+      "applicant_id": "APPL002",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "CASE-APP8E67CC3D056B-20250611-001",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T02:37:30.747865Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-06T08:09:25.311182",
+    "applicant_id": "APPL003",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL003",
+      "age": 33,
+      "income": 60000,
+      "employment_type": "contract",
+      "credit_score": 550,
+      "loan_amount": 80000,
+      "tenure_months": 60,
+      "existing_liabilities": 15000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-76F5FD409E11",
+      "applicant_id": "APPL003",
+      "decision": "Reject",
+      "risk_score": 82.0,
+      "confidence_level": 0.0091,
+      "case_id": "CASE-APP-76F5FD409E11",
+      "explanation": "After a thorough review of your application, we are unable to approve your loan request at this time. Your credit score of 550 falls below our minimum threshold of 600, which is a firm eligibility requirement. Additionally, your current debt-to-income ratio of 51.67% indicates that a significant portion of your monthly income is already committed to existing obligations, leaving limited capacity to absorb a new loan repayment. Your employment as a contract worker, while not disqualifying on its own, does not satisfy the conditions required for approval alongside the other risk factors present. We encourage you to focus on improving your credit score, reducing existing liabilities, and building a more stable financial profile before reapplying.",
+      "key_factors": [
+        "Credit score of 550 is below the hard rejection threshold of 600 \u2014 subprime range indicating significant prior financial distress",
+        "DTI ratio of 51.67% falls in the 0.50\u20130.75 REVIEW band but is compounded by a simultaneously triggering REJECT condition (credit score < 600)",
+        "Employment type is 'contract', which does not qualify as 'salaried' or 'self_employed' \u2014 fails the APPROVE employment condition",
+        "All three primary financial risk indicators (DTI, credit score, employment stability) align in HIGH risk with no offsetting positives",
+        "Loan-to-income ratio of 1.33x is within acceptable range, but provides no meaningful offset given the severity of other risk flags"
+      ],
+      "timestamp": "2026-07-06T02:39:25.298230Z"
+    },
+    "error": null
+  }
+]

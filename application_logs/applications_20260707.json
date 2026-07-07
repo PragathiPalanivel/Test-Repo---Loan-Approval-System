@@ -1,0 +1,366 @@
+[
+  {
+    "timestamp": "2026-07-07T04:40:14.922545",
+    "applicant_id": "APPL001",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL001",
+      "age": 31,
+      "income": 85000,
+      "employment_type": "salaried",
+      "credit_score": 780,
+      "loan_amount": 100000,
+      "tenure_months": 60,
+      "existing_liabilities": 0,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-1CF82AED3E22",
+      "applicant_id": "APPL001",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T23:10:14.786159Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-07T04:41:39.214557",
+    "applicant_id": "APPL002",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL002",
+      "age": 34,
+      "income": 100000,
+      "employment_type": "salaried",
+      "credit_score": 810,
+      "loan_amount": 90000,
+      "tenure_months": 60,
+      "existing_liabilities": 5000,
+      "location": "New Jersey"
+    },
+    "decision": {
+      "application_id": "APP-22F7895ED487",
+      "applicant_id": "APPL002",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T23:11:39.130157Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-07T04:42:56.634329",
+    "applicant_id": "APPL003",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL003",
+      "age": 34,
+      "income": 50000,
+      "employment_type": "contract",
+      "credit_score": 540,
+      "loan_amount": 100000,
+      "tenure_months": 60,
+      "existing_liabilities": 20000,
+      "location": "Mount Laurel"
+    },
+    "decision": {
+      "application_id": "APP-D2944248BE2D",
+      "applicant_id": "APPL003",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T23:12:56.550174Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-07T04:44:20.752113",
+    "applicant_id": "APPL001",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL001",
+      "age": 35,
+      "income": 80000,
+      "employment_type": "salaried",
+      "credit_score": 820,
+      "loan_amount": 100000,
+      "tenure_months": 55,
+      "existing_liabilities": 0,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-280FBD162CA9",
+      "applicant_id": "APPL001",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T23:14:20.653699Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-07T05:00:58.066381",
+    "applicant_id": "APPL010",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL010",
+      "age": 35,
+      "income": 80000,
+      "employment_type": "salaried",
+      "credit_score": 830,
+      "loan_amount": 90000,
+      "tenure_months": 60,
+      "existing_liabilities": 0,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-7FB85240C606",
+      "applicant_id": "APPL010",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T23:30:57.974351Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-07T05:01:50.393672",
+    "applicant_id": "APPL011",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL011",
+      "age": 33,
+      "income": 80000,
+      "employment_type": "salaried",
+      "credit_score": 820,
+      "loan_amount": 60000,
+      "tenure_months": 60,
+      "existing_liabilities": 0,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-9C44D70B5C3B",
+      "applicant_id": "APPL011",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T23:31:50.314609Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-07T05:01:53.900727",
+    "applicant_id": "APPL011",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL011",
+      "age": 33,
+      "income": 80000,
+      "employment_type": "salaried",
+      "credit_score": 820,
+      "loan_amount": 60000,
+      "tenure_months": 60,
+      "existing_liabilities": 0,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-3EEB0FB79481",
+      "applicant_id": "APPL011",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T23:31:53.841785Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-07T05:15:31.997104",
+    "applicant_id": "APPL012",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL012",
+      "age": 34,
+      "income": 100000,
+      "employment_type": "salaried",
+      "credit_score": 840,
+      "loan_amount": 90000,
+      "tenure_months": 60,
+      "existing_liabilities": 5000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-308EF58F5539",
+      "applicant_id": "APPL012",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T23:45:31.826353Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-07T05:20:35.127123",
+    "applicant_id": "APPL013",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL013",
+      "age": 33,
+      "income": 75000,
+      "employment_type": "contract",
+      "credit_score": 550,
+      "loan_amount": 130000,
+      "tenure_months": 60,
+      "existing_liabilities": 15000,
+      "location": "Sao Paulo"
+    },
+    "decision": {
+      "application_id": "APP-AE6344309123",
+      "applicant_id": "APPL013",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T23:50:35.043453Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-07T05:29:16.948594",
+    "applicant_id": "APPL014",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL014",
+      "age": 34,
+      "income": 75000,
+      "employment_type": "contract",
+      "credit_score": 680,
+      "loan_amount": 110000,
+      "tenure_months": 60,
+      "existing_liabilities": 10000,
+      "location": "Sao Paulo"
+    },
+    "decision": {
+      "application_id": "APP-93BA41FB6DD4",
+      "applicant_id": "APPL014",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-06T23:59:16.868362Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-07T05:32:34.878819",
+    "applicant_id": "APPL015",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL015",
+      "age": 37,
+      "income": 90000,
+      "employment_type": "salaried",
+      "credit_score": 830,
+      "loan_amount": 80000,
+      "tenure_months": 60,
+      "existing_liabilities": 20000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-C389EC3DF230",
+      "applicant_id": "APPL015",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-07T00:02:34.784808Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-07T05:43:33.787614",
+    "applicant_id": "APPL016",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL016",
+      "age": 35,
+      "income": 90000,
+      "employment_type": "salaried",
+      "credit_score": 760,
+      "loan_amount": 120000,
+      "tenure_months": 60,
+      "existing_liabilities": 5000,
+      "location": "New York"
+    },
+    "decision": {
+      "application_id": "APP-05307516E6DE",
+      "applicant_id": "APPL016",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-07T00:13:33.701269Z"
+    },
+    "error": null
+  },
+  {
+    "timestamp": "2026-07-07T05:45:01.039628",
+    "applicant_id": "APPL017",
+    "status": "success",
+    "form_data": {
+      "applicant_id": "APPL017",
+      "age": 37,
+      "income": 90000,
+      "employment_type": "salaried",
+      "credit_score": 800,
+      "loan_amount": 80000,
+      "tenure_months": 50,
+      "existing_liabilities": 10000,
+      "location": "New Jersey"
+    },
+    "decision": {
+      "application_id": "APP-10AE5725703C",
+      "applicant_id": "APPL017",
+      "decision": "Review",
+      "risk_score": 50.0,
+      "confidence_level": 0.5,
+      "case_id": "",
+      "explanation": "Decision pending",
+      "key_factors": [],
+      "timestamp": "2026-07-07T00:15:00.930687Z"
+    },
+    "error": null
+  }
+]
